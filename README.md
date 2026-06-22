@@ -33,7 +33,7 @@ A modern coffee shop website designed with a premium aesthetic, responsive layou
 ## 🔗 Freelance Services
 
 Fiverr Profile:
-https://www.fiverr.com/sellers/alpha32tr/edit
+https://www.fiverr.com/alpha32tr
 
 Portfolio Website:
 https://ramazan-tasci.github.io/Caffauro/

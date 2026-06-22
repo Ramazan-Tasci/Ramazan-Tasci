@@ -1,28 +1,43 @@
-# Hi, I'm a Freelance Web Developer 👋
+# Hi, I'm Ramazan 👋
 
-I build modern, responsive and visually strong websites using HTML & CSS.
+Web Developer focused on creating modern, responsive, and visually appealing websites.
 
----
+## 🚀 Services
 
-## 🚀 What I do
-- Freelance website design
-- Landing pages (restaurants, cafes, businesses)
-- UI-focused frontend development
-- Game development (learning stage)
+* Website Design
+* Landing Pages
+* Responsive Web Development
+* Business Websites
+* Portfolio Websites
 
----
+## 💼 Portfolio
 
-## 💼 Current Project
-- Caffauro Coffee Website (Portfolio Project)
+### Caffauro Coffee Website
 
----
+A modern coffee shop website designed with a premium aesthetic, responsive layout, and clean user experience.
 
-## 🛠️ Tech Stack
-- HTML5
-- CSS3
-- Responsive Design
+## 🛠️ Technologies
 
----
+* HTML5
+* CSS3
+* Responsive Design
+* Git & GitHub
+* Visual Studio Code
+
+## 🌱 Currently Learning
+
+* JavaScript
+* UI/UX Design
+* Unity Game Development
+
+## 🔗 Freelance Services
+
+Fiverr Profile:
+https://www.fiverr.com/sellers/alpha32tr/edit
+
+Portfolio Website:
+https://ramazan-tasci.github.io/Caffauro/
 
 ## 📫 Contact
-Open for freelance work and collaborations.
+
+Open to freelance opportunities, collaborations, and web design projects.
